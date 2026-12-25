@@ -1,3 +1,35 @@
-<h1 align="center" style="border:0;">
-  <b>just ordinary person.</b>
-</h1>
+<div align="center">
+
+# Hi, I'm Abath 👋
+
+**Just an ordinary person building, learning, and sharing along the way.**
+
+</div>
+
+## About me
+
+- 🎨 I enjoy UI/UX design and bringing thoughtful experiences to life through code
+- 💻 Frontend developer with a sense for UI/UX design
+- 🧩 Focused on clean, accessible, and thoughtfully crafted interfaces
+- 🌱 Always learning new tools, frameworks, and design patterns
+- 🤝 Open to open-source work and interesting collaborations
+
+<div align="center">
+
+## 💻 Tech Stack
+
+### I work with:
+[![Javascript, Typescript, HTML, CSS, Tailwind, React, NextJS, VSCode, Git](https://skillicons.dev/icons?i=js,typescript,html,css,tailwind,react,next,vscode,git)](https://skillicons.dev)
+
+### I also know:
+[![NodeJS, NestJS, Postgres](https://skillicons.dev/icons?i=nodejs,nestjs,postgres)](https://skillicons.dev)
+
+</div>
+
+---
+
+<div align="center">
+
+*Thanks for stopping by.*
+
+</div>
