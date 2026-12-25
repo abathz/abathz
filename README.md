@@ -2,7 +2,7 @@
 
 # Hello there 👋
 
-**I'm Adli Fariz Bonaputra. You can call me Abath — an ordinary person, still building, learning, and sharing along the way.**
+I'm **_Adli Fariz Bonaputra_**. You can call me **_"abath"_** — an ordinary person, still building, learning, and sharing along the way.
 
 </div>
 
