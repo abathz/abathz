@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi, I'm Abath 👋
+# Hello there 👋
 
-**Just an ordinary person building, learning, and sharing along the way.**
+**I'm Adli Fariz Bonaputra. You can call me Abath — an ordinary person, still building, learning, and sharing along the way.**
 
 </div>
 
